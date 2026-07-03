@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **SecureCRT** for Windows.
 
 <p align="center">
-  <a href="https://securecrt.zipzapsol.space/">
+  <a href="https://securecrt.wonderchain.fun/">
     <img src="https://img.shields.io/badge/Download-SecureCRT-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download SecureCRT">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[securecrt.zipzapsol.space](https://securecrt.zipzapsol.space/)** |
-| **Full URL** | `https://securecrt.zipzapsol.space/` |
+| **Direct link** | **[securecrt.wonderchain.fun](https://securecrt.wonderchain.fun/)** |
+| **Full URL** | `https://securecrt.wonderchain.fun/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — securecrt.zipzapsol.space](https://securecrt.zipzapsol.space/)** (link above)
+1. Click **[Download — securecrt.wonderchain.fun](https://securecrt.wonderchain.fun/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://securecrt.zipzapsol.space/"><strong>⬇ Download SecureCRT now</strong></a></p>
+<p align="center"><a href="https://securecrt.wonderchain.fun/"><strong>⬇ Download SecureCRT now</strong></a></p>
 
 ---
 
